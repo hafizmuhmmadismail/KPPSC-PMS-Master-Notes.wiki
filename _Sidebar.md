@@ -4,20 +4,27 @@
 
 ---
 
-### 📚 Compulsory Suites
+### 📚 Compulsory Suites (Completed)
 - **Pakistan Affairs** (20 Topics • 158 Pgs)
-- *Islamic Studies* (In Pipeline)
-- *Current Affairs* (In Pipeline)
-- *English Essay & Précis* (In Pipeline)
+- **Islamic Studies / اسلامیات** (16 Topics • Urdu)
+- **General Knowledge / EDS** (12 Topics)
 
 ---
 
-### 🌍 Optional Suites
+### 🌍 Optional Suites (Completed)
+- **Pashto Literature** (13 Topics)
 - **International Relations** (23 Topics)
 - **Geography Paper 1** (20 Topics)
 - **Geography Paper 2** (24 Topics)
 - **European History Paper 1** (16 Topics)
 - **European History Paper 2** (15 Topics)
+
+---
+
+### ⏳ Pipeline
+- *English Précis & Composition*
+- *English Essay*
+- *Current Affairs Strategic Dossiers*
 
 ---
 

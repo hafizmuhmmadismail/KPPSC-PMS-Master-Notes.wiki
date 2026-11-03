@@ -21,30 +21,29 @@ Traditional market notes and guidebooks suffer from superficial coverage, descri
 
 ## 📊 2. Current Project Layout & Subject Inventory
 
-The project currently encompasses **118 Master Topics** across completed optional suites, with an expanding pipeline for remaining optional and compulsory papers:
+The project currently encompasses **159 Master Topics** across completed optional suites, with an expanding pipeline for remaining optional and compulsory papers:
 
 ```
 KPPSC PMS Curriculum Suite
 │
-├── 🟢 COMPLETED SUITES
-│   ├── International Relations (100 Marks)       -> 23 Topics [100% Past Papers 2013-2025]
-│   ├── Pakistan Affairs (100 Marks - Compulsory)  -> 20 Topics [158 Pages • 100% Past Papers 2008–2025]
-│   ├── Geography Paper 1: Physical (100 Marks)   -> 20 Topics [100% Past Papers 2008-2025]
-│   ├── Geography Paper 2: Human/Reg (100 Marks)  -> 24 Topics [100% Past Papers 2008-2025]
-│   ├── European History Paper 1 (100 Marks)      -> 16 Topics [1789–1870 French Rev to Unification]
-│   └── European History Paper 2 (100 Marks)      -> 15 Topics [1871–1960 Bismarck to Cold War]
+├── 🟢 COMPLETED SUITES (159 Master Examination Topics)
+│   ├── Pakistan Affairs (Compulsory • 100 Marks)      -> 20 Topics [158 Pages • 100% Past Papers 2008–2025]
+│   ├── Islamic Studies (Compulsory • 100 Marks)       -> 16 Topics [Urdu Medium • Quran/Hadith • 100% Past Papers]
+│   ├── General Knowledge / EDS (Compulsory • 100 M)   -> 12 Topics [Science & Environment • 100% Past Papers]
+│   ├── Pashto Literature & Grammar (100 Marks)        -> 13 Topics [Prose, Poetry, Solved Papers 2008–2025]
+│   ├── International Relations (100 Marks)            -> 23 Topics [100% Past Papers 2013–2025]
+│   ├── Geography Paper 1: Physical (100 Marks)        -> 20 Topics [100% Past Papers 2008–2025]
+│   ├── Geography Paper 2: Human/Reg (100 Marks)       -> 24 Topics [100% Past Papers 2008–2025]
+│   ├── European History Paper 1 (100 Marks)           -> 16 Topics [1789–1870 French Rev to Unification]
+│   └── European History Paper 2 (100 Marks)           -> 15 Topics [1871–1960 Bismarck to Cold War]
 │
 ├── 🟡 ACTIVE PIPELINE (Phase 2)
-│   ├── Journalism & Mass Communication (100 M)   -> Syllabus Decomposed; Past Papers Cataloged
-│   ├── Pashto Literature (100 Marks)             -> Poet Archives & Past MCQs Organized
-│   └── European History Format Upgrade           -> Upgrading to Multi-Question Verbatim Table
+│   ├── English Précis & Composition (100 Marks)       -> Rule Engine, Grammar, Solved Passages & Vocab
+│   ├── English Essay (100 Marks)                      -> Outline Architectures & Thematic Blueprints
+│   └── Current Affairs Dynamics & Global Issues       -> Geopolitical Factsheets & Strategic Dossiers
 │
-└── ⚪ SCHEDULED COMPULSORIES (Phase 3 & 4)
-    ├── English Précis & Composition (100 Marks)  -> Rule Engine & Past Solved Passages
-    ├── English Essay (100 Marks)                 -> Thematic Argumentative Blueprints
-    ├── Pakistan Affairs (100 Marks)              -> Pre/Post-Partition Institutional Q&A
-    ├── Islamic Studies / Islamiat (100 Marks)    -> Governance, Human Rights & Quranic Matrices
-    └── Current Affairs & General Knowledge       -> Structural Global Issues & Dynamic Factsheets
+└── ⚪ SCHEDULED EXPANSIONS
+    └── Journalism & Mass Communication (100 Marks)    -> Theories, Media Laws & Development Communication
 ```
 
 ---
