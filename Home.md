@@ -21,13 +21,14 @@ Traditional market notes and guidebooks suffer from superficial coverage, descri
 
 ## 📊 2. Current Project Layout & Subject Inventory
 
-The project currently encompasses **159 Master Topics** across completed optional suites, with an expanding pipeline for remaining optional and compulsory papers:
+The project currently encompasses **179 Master Topics** across 10 completed examination suites, with an expanding pipeline for remaining optional and compulsory papers:
 
 ```
 KPPSC PMS Curriculum Suite
 │
-├── 🟢 COMPLETED SUITES (159 Master Examination Topics)
+├── 🟢 COMPLETED SUITES (179 Master Examination Topics)
 │   ├── Pakistan Affairs (Compulsory • 100 Marks)      -> 20 Topics [158 Pages • 100% Past Papers 2008–2025]
+│   ├── Current Affairs (Compulsory • 100 Marks)       -> 20 Topics [118 Pages • 100% Past Papers 2008–2025]
 │   ├── Islamic Studies (Compulsory • 100 Marks)       -> 16 Topics [Urdu Medium • Quran/Hadith • 100% Past Papers]
 │   ├── General Knowledge / EDS (Compulsory • 100 M)   -> 12 Topics [Science & Environment • 100% Past Papers]
 │   ├── Pashto Literature & Grammar (100 Marks)        -> 13 Topics [Prose, Poetry, Solved Papers 2008–2025]
@@ -37,13 +38,13 @@ KPPSC PMS Curriculum Suite
 │   ├── European History Paper 1 (100 Marks)           -> 16 Topics [1789–1870 French Rev to Unification]
 │   └── European History Paper 2 (100 Marks)           -> 15 Topics [1871–1960 Bismarck to Cold War]
 │
-├── 🟡 ACTIVE PIPELINE (Phase 2)
+├── 🟡 ACTIVE PIPELINE (Phase 2 & 3)
 │   ├── English Précis & Composition (100 Marks)       -> Rule Engine, Grammar, Solved Passages & Vocab
 │   ├── English Essay (100 Marks)                      -> Outline Architectures & Thematic Blueprints
-│   └── Current Affairs Dynamics & Global Issues       -> Geopolitical Factsheets & Strategic Dossiers
+│   └── Journalism & Mass Communication (100 Marks)    -> Theories, Media Laws & Development Communication
 │
 └── ⚪ SCHEDULED EXPANSIONS
-    └── Journalism & Mass Communication (100 Marks)    -> Theories, Media Laws & Development Communication
+    └── Political Science & Public Administration      -> Constitutional Frameworks & Administrative Governance
 ```
 
 ---
@@ -75,27 +76,28 @@ flowchart TD
         A4["Wordcraft Native Compilation Engine"]
     end
 
-    subgraph PHASE_2["Phase 2: High-Scoring Optionals (CURRENT)"]
-        B1["Journalism & Mass Communication (18 Topics)"]
-        B2["Pashto Literature Master Suite (15 Topics)"]
-        B3["EH Paper 1 & 2 Verbatim Question Upgrade"]
+    subgraph PHASE_CORE["Phase 2: Compulsory Core (COMPLETED)"]
+        D1["Pakistan Affairs Bank (20 Topics • 158 Pgs)"]
+        D2["Current Affairs Strategic Bank (20 Topics • 118 Pgs)"]
+        D3["Islamic Studies Governance Bank (16 Topics)"]
+        D4["General Knowledge & EDS Bank (12 Topics)"]
     end
 
-    subgraph PHASE_3["Phase 3: English Compulsories"]
+    subgraph PHASE_OPT["Phase 3: High-Scoring Optionals (CURRENT)"]
+        B1["Pashto Literature Master Suite (13 Topics - COMPLETED)"]
+        B2["Journalism & Mass Communication (18 Topics - ACTIVE)"]
+        B3["EH Paper 1 & 2 Verbatim Alignment Upgrade"]
+    end
+
+    subgraph PHASE_ENG["Phase 4: English Compulsories (UPCOMING)"]
         C1["English Précis & Composition Rulebook"]
         C2["Past Solved Précis (2010–2025)"]
         C3["English Essay Thematic Blueprints (10 Areas)"]
     end
 
-    subgraph PHASE_4["Phase 4: Core General Compulsories"]
-        D1["Pakistan Affairs Institutional Bank"]
-        D2["Islamic Studies Governance & Sharia Matrices"]
-        D3["Current Affairs Dynamic Strategic Dossiers"]
-    end
-
-    PHASE_1 --> PHASE_2
-    PHASE_2 --> PHASE_3
-    PHASE_3 --> PHASE_4
+    PHASE_1 --> PHASE_CORE
+    PHASE_CORE --> PHASE_OPT
+    PHASE_OPT --> PHASE_ENG
 ```
 
 ### Detailed Phase Execution Plan:
@@ -109,35 +111,37 @@ flowchart TD
 - [x] Generate 31 European History Topics (`.md`, `.docx`, `.pdf`).
 - [x] Setup and launch public GitHub repository: [`hafizmuhmmadismail/KPPSC-PMS-Master-Notes`](https://github.com/hafizmuhmmadismail/KPPSC-PMS-Master-Notes).
 
-### 📍 Phase 2: High-Scoring Optional Subjects *(Current Execution)*
-- [ ] **Milestone 2.1 — Journalism & Mass Communication (100 Marks)**:
+### 📍 Phase 2: Core Compulsories *(Completed & Verified)*
+- [x] **Milestone 2.1 — Pakistan Affairs (Compulsory • 100 Marks)**:
+  - 20 Master Topics (158 Pages), 100% past paper mapping 2008–2025.
+  - Constitutional evolution (1956, 1962, 1973, 18th Amendment), civil-military relations, federalism, economic recovery.
+- [x] **Milestone 2.2 — Current Affairs (Compulsory • 100 Marks)**:
+  - 20 Master Topics (118 Pages), 100% past paper mapping 2008–2025.
+  - Deconstructed all 12 syllabus sections: Pak-US, CPEC-II, Afghanistan/TTP, Kashmir/Article 370, Nuclear Stability, BRICS+/World Order, Middle East/Gaza, European Security, Central Asia, Multilateral Orgs, Economy/IMF, NSP/Geoeconomics, Transboundary Water, Climate Finance, Energy Crisis, Balochistan/Gwadar, Governance Deficits, Education/Population, Hybrid/5GW Warfare, and Globalization.
+- [x] **Milestone 2.3 — Islamic Studies (Compulsory • 100 Marks)**:
+  - 16 Master Topics in Urdu Medium with authentic Quranic ayat and Hadith citations.
+  - Islamic administrative, economic, human rights, and judicial systems.
+- [x] **Milestone 2.4 — General Knowledge / EDS (Compulsory • 100 Marks)**:
+  - 12 Master Topics covering physical/biological sciences, environmental crises, energy technologies, and food sciences.
+
+### 📍 Phase 3: High-Scoring Optional Subjects *(Current Execution)*
+- [x] **Milestone 3.1 — Pashto Literature (100 Marks)**:
+  - Classical poetry (Khushal Khan Khattak, Rahman Baba, Abdul Hamid Mashokhel).
+  - Modern prose and poetry (Hamza Baba, Ghani Khan, modern short story).
+- [ ] **Milestone 3.2 — Journalism & Mass Communication (100 Marks)**:
   - Decompose syllabus into 18–20 Master Topics.
   - Ingest Mirza Muhammad Yousaf (*Exploring Journalism*) and Abid Teham references.
   - Cross-reference all KPPSC Journalism past paper questions.
   - Generate full triple-format (`.md`, `.docx`, `.pdf`) master notes.
-- [ ] **Milestone 2.2 — Pashto Literature (100 Marks)**:
-  - Structure classical poetry (Khushal Khan Khattak, Rahman Baba, Abdul Hamid Mashokhel).
-  - Structure modern poetry & prose (Hamza Baba, Ghani Khan, modern drama/short stories).
-  - Cross-reference Past Papers & compile proverbs and solved MCQs.
-- [ ] **Milestone 2.3 — European History Verbatim Alignment Upgrade**:
+- [ ] **Milestone 3.3 — European History Verbatim Alignment Upgrade**:
   - Retrofit European History Papers 1 & 2 with the unified multi-year `EXAM QUESTIONS LINKED:` table row.
 
-### 📍 Phase 3: English Compulsories *(Weeks 4–5)*
-- [ ] **Milestone 3.1 — English Précis & Composition (100 Marks)**:
+### 📍 Phase 4: English Compulsories *(Upcoming)*
+- [ ] **Milestone 4.1 — English Précis & Composition (100 Marks)**:
   - Rule-based précis writing methodology & 2008–2025 solved past précis passages.
   - Idioms, pair of words, prepositional phrases, and sentence correction banks.
-- [ ] **Milestone 3.2 — English Essay (100 Marks)**:
+- [ ] **Milestone 4.2 — English Essay (100 Marks)**:
   - 10 Comprehensive argumentative outlines across recurring themes (Governance, Education, Climate, Economy, AI & Tech, Foreign Policy).
-
-### 📍 Phase 4: Core General Compulsories *(Weeks 6–8)*
-- [ ] **Milestone 4.1 — Pakistan Affairs (100 Marks)**:
-  - Constitutional evolution (1956, 1962, 1973, 18th Amendment).
-  - Economic, foreign policy, and federal-provincial resource allocation issues.
-- [ ] **Milestone 4.2 — Islamic Studies (100 Marks)**:
-  - Quranic verses and Hadith citations with English/Urdu references.
-  - Islam's socio-economic and political system compared with Western models.
-- [ ] **Milestone 4.3 — Current Affairs & General Knowledge**:
-  - Deconstructed global conflicts, regional diplomacy, and data dashboards.
 
 ---
 
