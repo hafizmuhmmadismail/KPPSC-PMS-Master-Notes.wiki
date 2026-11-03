@@ -5,6 +5,7 @@
 ---
 
 ### 📚 Compulsory Suites (Completed)
+- **English Précis & Composition** (7 Volumes • 43 Pgs)
 - **Pakistan Affairs** (20 Topics • 158 Pgs)
 - **Current Affairs** (20 Topics • 118 Pgs)
 - **Islamic Studies / اسلامیات** (16 Topics • Urdu)
@@ -23,7 +24,6 @@
 ---
 
 ### ⏳ Pipeline
-- *English Précis & Composition*
 - *English Essay*
 - *Journalism & Mass Communication*
 
