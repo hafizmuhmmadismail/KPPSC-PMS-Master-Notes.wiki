@@ -1,4 +1,3 @@
-
 # 🏛️ KPPSC PMS Institutional Master Notes — Project Layout & Strategic Roadmap
 
 > **Official Project Wiki & Execution Roadmap for Khyber Pakhtunkhwa Provincial Management Service (KPPSC PMS) and Federal Public Service Commission (CSS) Competitive Examinations.**
@@ -22,13 +21,14 @@ Traditional market notes and guidebooks suffer from superficial coverage, descri
 
 ## 📊 2. Current Project Layout & Subject Inventory
 
-The project currently encompasses **98 Master Topics** across completed optional suites, with an expanding pipeline for remaining optional and compulsory papers:
+The project currently encompasses **118 Master Topics** across completed optional suites, with an expanding pipeline for remaining optional and compulsory papers:
 
 ```
 KPPSC PMS Curriculum Suite
 │
-├── 🟢 COMPLETED SUITES (Phase 1)
+├── 🟢 COMPLETED SUITES
 │   ├── International Relations (100 Marks)       -> 23 Topics [100% Past Papers 2013-2025]
+│   ├── Pakistan Affairs (100 Marks - Compulsory)  -> 20 Topics [158 Pages • 100% Past Papers 2008–2025]
 │   ├── Geography Paper 1: Physical (100 Marks)   -> 20 Topics [100% Past Papers 2008-2025]
 │   ├── Geography Paper 2: Human/Reg (100 Marks)  -> 24 Topics [100% Past Papers 2008-2025]
 │   ├── European History Paper 1 (100 Marks)      -> 16 Topics [1789–1870 French Rev to Unification]
@@ -176,8 +176,3 @@ Colleagues who wish to extend this framework for other subjects can utilize the 
 - **Issue Tracker**: Use GitHub Issues to suggest new past-paper questions, empirical data updates, or corrections.
 - **Pull Requests**: Welcomed for syllabus expansions, case-study enhancements, and complementary subject dossiers.
 - **License**: Educational open-access repository for non-profit civil service aspirants.
-```
-
----
-
-*Once you click **Save Page** in Brave, tell me and I can also add custom sidebar navigation (`_Sidebar.md`) and dedicated subject wiki pages directly via Git!*
