@@ -21,12 +21,13 @@ Traditional market notes and guidebooks suffer from superficial coverage, descri
 
 ## 📊 2. Current Project Layout & Subject Inventory
 
-The project currently encompasses **186 Master Topics & Institutional Volumes** across 11 completed examination suites, with an expanding pipeline for remaining papers:
+The project currently encompasses **201 Master Topics & Institutional Volumes** across 12 completed examination suites, with an expanding pipeline for remaining papers:
 
 ```
 KPPSC PMS Curriculum Suite
 │
-├── 🟢 COMPLETED SUITES (186 Master Examination Topics & Volumes)
+├── 🟢 COMPLETED SUITES (201 Master Examination Topics & Volumes)
+│   ├── English Essay (Compulsory • 100 Marks)          -> 15 Master Essays [117 Pages • 62,052 Words • Jasra CSP Formula • 100% Past Papers 2008–2025]
 │   ├── English Précis & Composition (Compulsory • 100 M) -> 7 Volumes [43 Pages • 100% Past Papers 2008–2025]
 │   ├── Pakistan Affairs (Compulsory • 100 Marks)      -> 20 Topics [158 Pages • 100% Past Papers 2008–2025]
 │   ├── Current Affairs (Compulsory • 100 Marks)       -> 20 Topics [118 Pages • 100% Past Papers 2008–2025]
@@ -39,8 +40,7 @@ KPPSC PMS Curriculum Suite
 │   ├── European History Paper 1 (100 Marks)           -> 16 Topics [1789–1870 French Rev to Unification]
 │   └── European History Paper 2 (100 Marks)           -> 15 Topics [1871–1960 Bismarck to Cold War]
 │
-├── 🟡 ACTIVE PIPELINE (Phase 3 & 4)
-│   ├── English Essay (100 Marks)                      -> Outline Architectures & Thematic Blueprints
+├── 🟡 ACTIVE PIPELINE (Phase 3)
 │   └── Journalism & Mass Communication (100 Marks)    -> Theories, Media Laws & Development Communication
 │
 └── ⚪ SCHEDULED EXPANSIONS
@@ -77,6 +77,7 @@ flowchart TD
     end
 
     subgraph PHASE_CORE["Phase 2: Compulsory Core (COMPLETED)"]
+        D0["English Essay (15 Master Essays • 117 Pgs • 62k Words)"]
         D1["English Précis & Composition (7 Volumes • 43 Pgs)"]
         D2["Pakistan Affairs Bank (20 Topics • 158 Pgs)"]
         D3["Current Affairs Strategic Bank (20 Topics • 118 Pgs)"]
@@ -84,19 +85,14 @@ flowchart TD
         D5["General Knowledge & EDS Bank (12 Topics)"]
     end
 
-    subgraph PHASE_OPT["Phase 3: High-Scoring Optionals (CURRENT)"]
+    subgraph PHASE_OPT["Phase 3: High-Scoring Optionals (ACTIVE)"]
         B1["Pashto Literature Master Suite (13 Topics - COMPLETED)"]
         B2["Journalism & Mass Communication (18 Topics - ACTIVE)"]
         B3["EH Paper 1 & 2 Verbatim Alignment Upgrade"]
     end
 
-    subgraph PHASE_ENG["Phase 4: English Essay (UPCOMING)"]
-        C1["English Essay Thematic Blueprints (10 Master Outlines)"]
-    end
-
     PHASE_1 --> PHASE_CORE
     PHASE_CORE --> PHASE_OPT
-    PHASE_OPT --> PHASE_ENG
 ```
 
 ### Detailed Phase Execution Plan:
@@ -111,22 +107,31 @@ flowchart TD
 - [x] Setup and launch public GitHub repository: [`hafizmuhmmadismail/KPPSC-PMS-Master-Notes`](https://github.com/hafizmuhmmadismail/KPPSC-PMS-Master-Notes).
 
 ### 📍 Phase 2: Core Compulsories *(Completed & Verified)*
-- [x] **Milestone 2.1 — English Précis & Composition (Compulsory • 100 Marks)**:
+- [x] **Milestone 2.1 — English Essay (Compulsory • 100 Marks)**:
+  - 15 Master Institutional Essays (117 Pages in DOCX, MD, PDF • 62,052 Words), 100% past paper mapping 2008–2025.
+  - Complete adoption of Mureed Hussain Jasra CSP's structural formula (Universal Headings, Thesis Statements, 6–8 sentence body paragraphs with discourse markers and clinchers, scholar quotes, empirical statistics).
+  - 5 Broad Thematic Domains covered:
+    1. Governance, Politics & Institutions (E01 Good Governance, E02 Democracy in Pakistan, E11 Civic Sense & Rule of Law).
+    2. International Relations & Global Order (E03 Rise of Nationalism, E04 Failure of International Organizations, E05 Palestine Conundrum).
+    3. Science, Technology & Environment (E06 Climate Change & Resilience, E07 Water Crisis & IWT, E08 Artificial Intelligence).
+    4. Socio-Economic Realities & Gender (E09 Women Empowerment, E10 Education System Reforms, E15 Anti-Racism).
+    5. Philosophical, Literary & Abstract (E12 Man Born Free but in Chains, E13 When Knowledge Becomes Ignorance, E14 Young Habits Die Hard).
+- [x] **Milestone 2.2 — English Précis & Composition (Compulsory • 100 Marks)**:
   - 7 Master Institutional Volumes (43 Pages in DOCX, MD, PDF), 100% past paper mapping 2008–2025.
   - Complete Précis manual & 5 solved exam passages (2022, 2016, 2013, 2010, 2008).
   - Complete Reading Comprehension engine & 5 solved philosophical/economic passages (Ruskin, Bodamer, Fossil fuels, Nationalism, Subliminal ads).
   - 14 Solved 300-Word Mini-Essays covering all past paper topics (Peshawar BRT, Sports, Disparity, Pollution, Journalism, etc.).
   - 100% Solved Reported Speech, Active/Passive Voice, Word Order, Preposition Collocations, Idioms Bank, and Pair of Words.
-- [x] **Milestone 2.2 — Pakistan Affairs (Compulsory • 100 Marks)**:
+- [x] **Milestone 2.3 — Pakistan Affairs (Compulsory • 100 Marks)**:
   - 20 Master Topics (158 Pages), 100% past paper mapping 2008–2025.
   - Constitutional evolution (1956, 1962, 1973, 18th Amendment), civil-military relations, federalism, economic recovery.
-- [x] **Milestone 2.3 — Current Affairs (Compulsory • 100 Marks)**:
+- [x] **Milestone 2.4 — Current Affairs (Compulsory • 100 Marks)**:
   - 20 Master Topics (118 Pages), 100% past paper mapping 2008–2025.
   - Deconstructed all 12 syllabus sections: Pak-US, CPEC-II, Afghanistan/TTP, Kashmir/Article 370, Nuclear Stability, BRICS+/World Order, Middle East/Gaza, European Security, Central Asia, Multilateral Orgs, Economy/IMF, NSP/Geoeconomics, Transboundary Water, Climate Finance, Energy Crisis, Balochistan/Gwadar, Governance Deficits, Education/Population, Hybrid/5GW Warfare, and Globalization.
-- [x] **Milestone 2.4 — Islamic Studies (Compulsory • 100 Marks)**:
+- [x] **Milestone 2.5 — Islamic Studies (Compulsory • 100 Marks)**:
   - 16 Master Topics in Urdu Medium with authentic Quranic ayat and Hadith citations.
   - Islamic administrative, economic, human rights, and judicial systems.
-- [x] **Milestone 2.5 — General Knowledge / EDS (Compulsory • 100 Marks)**:
+- [x] **Milestone 2.6 — General Knowledge / EDS (Compulsory • 100 Marks)**:
   - 12 Master Topics covering physical/biological sciences, environmental crises, energy technologies, and food sciences.
 
 ### 📍 Phase 3: High-Scoring Optional Subjects *(Current Execution)*
@@ -140,10 +145,6 @@ flowchart TD
   - Generate full triple-format (`.md`, `.docx`, `.pdf`) master notes.
 - [ ] **Milestone 3.3 — European History Verbatim Alignment Upgrade**:
   - Retrofit European History Papers 1 & 2 with the unified multi-year `EXAM QUESTIONS LINKED:` table row.
-
-### 📍 Phase 4: English Essay *(Upcoming)*
-- [ ] **Milestone 4.1 — English Essay (100 Marks)**:
-  - 10 Comprehensive argumentative outlines across recurring themes (Governance, Education, Climate, Economy, AI & Tech, Foreign Policy).
 
 ---
 
