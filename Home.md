@@ -21,13 +21,13 @@ Traditional market notes and guidebooks suffer from superficial coverage, descri
 
 ## 📊 2. Current Project Layout & Subject Inventory
 
-The project currently encompasses **201 Master Topics & Institutional Volumes** across 12 completed examination suites, with an expanding pipeline for remaining papers:
+The project currently encompasses **206 Master Topics & Institutional Volumes** across 12 completed examination suites, with an expanding pipeline for remaining papers:
 
 ```
 KPPSC PMS Curriculum Suite
 │
-├── 🟢 COMPLETED SUITES (201 Master Examination Topics & Volumes)
-│   ├── English Essay (Compulsory • 100 Marks)          -> 15 Master Essays [117 Pages • 62,052 Words • Jasra CSP Formula • 100% Past Papers 2008–2025]
+├── 🟢 COMPLETED SUITES (206 Master Examination Topics & Volumes)
+│   ├── English Essay (Compulsory • 100 Marks)          -> 20 Master Essays [157 Pages • 82,081 Words • Jasra CSP Formula • 100% Past Papers 2008–2026]
 │   ├── English Précis & Composition (Compulsory • 100 M) -> 7 Volumes [43 Pages • 100% Past Papers 2008–2025]
 │   ├── Pakistan Affairs (Compulsory • 100 Marks)      -> 20 Topics [158 Pages • 100% Past Papers 2008–2025]
 │   ├── Current Affairs (Compulsory • 100 Marks)       -> 20 Topics [118 Pages • 100% Past Papers 2008–2025]
@@ -77,7 +77,7 @@ flowchart TD
     end
 
     subgraph PHASE_CORE["Phase 2: Compulsory Core (COMPLETED)"]
-        D0["English Essay (15 Master Essays • 117 Pgs • 62k Words)"]
+        D0["English Essay (20 Master Essays • 157 Pgs • 82k Words)"]
         D1["English Précis & Composition (7 Volumes • 43 Pgs)"]
         D2["Pakistan Affairs Bank (20 Topics • 158 Pgs)"]
         D3["Current Affairs Strategic Bank (20 Topics • 118 Pgs)"]
@@ -108,14 +108,14 @@ flowchart TD
 
 ### 📍 Phase 2: Core Compulsories *(Completed & Verified)*
 - [x] **Milestone 2.1 — English Essay (Compulsory • 100 Marks)**:
-  - 15 Master Institutional Essays (117 Pages in DOCX, MD, PDF • 62,052 Words), 100% past paper mapping 2008–2025.
+  - 20 Master Institutional Essays (157 Pages in DOCX, MD, PDF • 82,081 Words), 100% past paper mapping 2008–2026.
   - Complete adoption of Mureed Hussain Jasra CSP's structural formula (Universal Headings, Thesis Statements, 6–8 sentence body paragraphs with discourse markers and clinchers, scholar quotes, empirical statistics).
   - 5 Broad Thematic Domains covered:
     1. Governance, Politics & Institutions (E01 Good Governance, E02 Democracy in Pakistan, E11 Civic Sense & Rule of Law).
-    2. International Relations & Global Order (E03 Rise of Nationalism, E04 Failure of International Organizations, E05 Palestine Conundrum).
-    3. Science, Technology & Environment (E06 Climate Change & Resilience, E07 Water Crisis & IWT, E08 Artificial Intelligence).
-    4. Socio-Economic Realities & Gender (E09 Women Empowerment, E10 Education System Reforms, E15 Anti-Racism).
-    5. Philosophical, Literary & Abstract (E12 Man Born Free but in Chains, E13 When Knowledge Becomes Ignorance, E14 Young Habits Die Hard).
+    2. International Relations & Global Order (E03 Rise of Nationalism, E04 Failure of International Organizations, E05 Palestine Conundrum, E17 Might vs. Right & The International Moral Order).
+    3. Science, Technology & Environment (E06 Climate Change & Resilience, E07 Water Crisis & IWT, E08 Artificial Intelligence, E16 AI & Unthinking Humans, E19 Civilizational Suicide & Ecological Hubris).
+    4. Socio-Economic Realities & Gender (E09 Women Empowerment, E10 Education System Reforms, E15 Anti-Racism, E20 Hyper-Connected Yet Utterly Alone).
+    5. Philosophical, Literary & Abstract (E12 Man Born Free but in Chains, E13 When Knowledge Becomes Ignorance, E14 Young Habits Die Hard, E18 Drowning in Information but Starving for Wisdom).
 - [x] **Milestone 2.2 — English Précis & Composition (Compulsory • 100 Marks)**:
   - 7 Master Institutional Volumes (43 Pages in DOCX, MD, PDF), 100% past paper mapping 2008–2025.
   - Complete Précis manual & 5 solved exam passages (2022, 2016, 2013, 2010, 2008).
